@@ -1,0 +1,9 @@
+[project]
+name = "secure-it-ops-toolkit"
+version = "0.1.0"
+description = "Open-source IT support, systems, network and security operations toolkit for small teams"
+requires-python = ">=3.10"
+license = {text = "MIT"}
+
+[project.scripts]
+secure-it-ops = "secure_it_ops.cli:main"
